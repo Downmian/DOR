@@ -1,0 +1,40 @@
+{
+  "proyectos": [
+    {
+      "title": "Backend con Django",
+      "description": "Desarrollo de lógica de servidor y APIs utilizando Python y Django.",
+      "link": "https://github.com/Downmian"
+    },
+    {
+      "title": "Gestión de BD SQL",
+      "description": "Diseño de esquemas relacionales y consultas complejas para aplicaciones web.",
+      "link": "https://github.com/Downmian"
+    }
+  ],
+  "habilidades": [
+    {
+      "name": "Python / Django",
+      "logo": "pi-code",
+      "description": "Creación de modelos y vistas.",
+      "level": 55
+    },
+    {
+      "name": "HTML5 / CSS3",
+      "logo": "pi-window-maximize",
+      "description": "Estructura web y maquetación con Tailwind.",
+      "level": 65
+    },
+    {
+      "name": "JavaScript",
+      "logo": "pi-bolt",
+      "description": "Interactividad básica y manipulación del DOM.",
+      "level": 45
+    },
+    {
+      "name": "SQL",
+      "logo": "pi-database",
+      "description": "Administración de bases de datos relacionales.",
+      "level": 60
+    }
+  ]
+}
